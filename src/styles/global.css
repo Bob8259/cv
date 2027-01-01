@@ -354,6 +354,32 @@ strong {
 
 /* Header ------------------------------------------------------------------ */
 
+.header-row {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.avatar {
+  flex: none;
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border);
+}
+
+@media (max-width: 600px) {
+  .header-row {
+    gap: 1.1rem;
+  }
+
+  .avatar {
+    width: 96px;
+    height: 96px;
+  }
+}
+
 .site-header h1 {
   margin: 0;
   font-size: 1.9rem;
@@ -553,6 +579,44 @@ strong {
 @media (max-width: 560px) {
   .page {
     padding-top: 32px;
+  }
+
+  /* Stack the profile header: avatar centered above the name block. */
+  .header-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .avatar {
+    width: 112px;
+    height: 112px;
+  }
+
+  .site-header h1 {
+    font-size: 1.65rem;
+  }
+
+  .contact {
+    justify-content: center;
+  }
+
+  /* Entry dates/GPA get their own left-aligned line under the title
+     instead of wrapping into a floating right-hand column. */
+  .entry-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.15rem;
+  }
+
+  .entry-head-side {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: flex-start;
+    gap: 0.1rem 0.75rem;
+    text-align: left;
   }
 
   .skills {

@@ -40,6 +40,8 @@ export interface Skill {
 export interface Profile {
   name: string;
   tagline: string;
+  /** Optional portrait image path (rendered as an avatar beside the name). */
+  photo?: string;
   links: Link[];
   intro: string;
 }

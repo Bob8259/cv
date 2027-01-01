@@ -7,6 +7,7 @@ import type { Cv } from "./types";
 export const cvZh: Cv = {
   profile: {
     name: "张开泰",
+    photo: "/my_photo.jpg",
     tagline: "软件开发者，香港科技大学信息技术硕士在读",
     links: [
       { label: "zhang_kt_hk@outlook.com", href: "mailto:zhang_kt_hk@outlook.com" },
