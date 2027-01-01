@@ -12,7 +12,7 @@ export const cvZh: Cv = {
       { label: "zhang_kt_hk@outlook.com", href: "mailto:zhang_kt_hk@outlook.com" },
       { label: "GitHub", href: "https://github.com/Bob8259" },
       { label: "LinkedIn", href: "https://www.linkedin.com/in/kaitai-zhang-b903b6338" },
-      { label: "简历 (PDF)", href: "/cv-zh.pdf" },
+      { label: "简历 (PDF)", href: "cv-zh.pdf" },
     ],
     intro:
       "我目前就读于香港科技大学信息技术硕士项目，预计于 2027 年 6 月毕业。本科毕业于香港浸会大学计算机科学专业，并曾在香港浸会大学担任研究助理和软件实习生。",
@@ -154,7 +154,7 @@ export const cvZh: Cv = {
           links: [
             {
               label: "安全分析摘要",
-              href: "/#/security",
+              href: "#/security",
             },
           ],
           bullets: [
@@ -168,7 +168,7 @@ export const cvZh: Cv = {
           title: "投资笔记",
           subtitle: "书稿（中文）· 独立量化研究项目",
           meta: "2026年",
-          links: [{ label: "阅读全书（PDF）", href: "/investment-notes.pdf" }],
+          links: [{ label: "阅读全书（PDF）", href: "investment-notes.pdf" }],
           bullets: [
             "撰写中文量化投资书稿，涵盖市场有效性、因子收益来源、逐类因子分析、因子衰减、资产选择与实战常见误区。",
             "以 <strong>Python</strong> 基于 <strong>CRSP</strong> 数据完成配套的独立量化研究，包括因子代理指标构建、稳健性检验与长期策略回测（1994–2025）。",

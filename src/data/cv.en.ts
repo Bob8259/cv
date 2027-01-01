@@ -12,7 +12,7 @@ export const cvEn: Cv = {
       { label: "zhang_kt_hk@outlook.com", href: "mailto:zhang_kt_hk@outlook.com" },
       { label: "GitHub", href: "https://github.com/Bob8259" },
       { label: "LinkedIn", href: "https://www.linkedin.com/in/kaitai-zhang-b903b6338" },
-      { label: "CV (PDF)", href: "/cv.pdf" },
+      { label: "CV (PDF)", href: "cv.pdf" },
     ],
     intro:
       "I'm a Master's student in Information Technology at the Hong Kong University of Science and Technology, expected to graduate in June 2027. I previously studied Computer Science at Hong Kong Baptist University and worked as a research assistant and software intern at HKBU.",
@@ -158,7 +158,7 @@ export const cvEn: Cv = {
           links: [
             {
               label: "Security analysis summary",
-              href: "/#/security",
+              href: "#/security",
             },
           ],
           bullets: [
@@ -172,7 +172,7 @@ export const cvEn: Cv = {
           title: "Investment Notes",
           subtitle: "Book manuscript (in Chinese) · Independent quantitative research project",
           meta: "2026",
-          links: [{ label: "Read the book (PDF)", href: "/investment-notes.pdf" }],
+          links: [{ label: "Read the book (PDF)", href: "investment-notes.pdf" }],
           bullets: [
             "Wrote a Chinese book manuscript on quantitative investing, covering market efficiency, factor returns, factor-by-factor analysis, factor decay, asset selection, and practical pitfalls.",
             "Backed it with independent <strong>Python</strong> research on <strong>CRSP</strong> data: factor proxy construction, robustness tests, and long-horizon strategy backtests (1994–2025).",
