@@ -161,6 +161,10 @@ export const cvEn: Cv = {
               label: "Security analysis summary",
               href: "#/security",
             },
+            {
+              label: "Demo video",
+              href: "https://www.bilibili.com/video/BV1Ty2bzfEuW/",
+            },
           ],
           bullets: [
             "Analyzed the native protection of a commercial mobile game client in an independent study: decoded the APK, diffed a clean <strong>/proc/&lt;pid&gt;/mem</strong> dump against the on-disk ELF to rebuild the ~5.11 MB runtime-decrypted image for <strong>IDA Pro</strong> / <strong>Hex-Rays</strong>, and mapped its startup checks using observational <strong>Frida</strong> hooks and matched-control experiments.",

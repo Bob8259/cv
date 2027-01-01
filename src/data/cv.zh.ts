@@ -157,6 +157,10 @@ export const cvZh: Cv = {
               label: "安全分析摘要",
               href: "#/security",
             },
+            {
+              label: "演示视频",
+              href: "https://www.bilibili.com/video/BV1Ty2bzfEuW/",
+            },
           ],
           bullets: [
             "在独立安全研究中分析某商业移动游戏客户端的原生保护：解码 APK，将干净的 <strong>/proc/&lt;pid&gt;/mem</strong> 内存转储与磁盘 ELF 逐段对比，重建约 5.11 MB 的运行时解密镜像供 <strong>IDA Pro</strong> / <strong>Hex-Rays</strong> 分析，并通过观察 <strong>Frida</strong> 钩子与匹配对照实验梳理其启动检查流程。",
