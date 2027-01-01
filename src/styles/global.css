@@ -471,9 +471,26 @@ strong {
   font-style: italic;
 }
 
+.entry-head-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.1rem;
+  text-align: right;
+}
+
 .entry-meta {
   color: var(--muted);
   font-size: 0.9rem;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.entry-gpa {
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 650;
+  line-height: 1.35;
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }

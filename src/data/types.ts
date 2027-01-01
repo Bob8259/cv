@@ -12,6 +12,8 @@ export interface Entry {
   subtitle?: string;
   /** Right-aligned date or date range. */
   meta?: string;
+  /** Right-aligned, emphasised line under `meta` (e.g. GPA). */
+  gpa?: string;
   /** Extra plain line under the heading. */
   note?: string;
   /** Inline links shown under the heading. */

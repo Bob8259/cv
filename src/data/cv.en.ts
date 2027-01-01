@@ -28,6 +28,7 @@ export const cvEn: Cv = {
           outline: "HKUST",
           subtitle: "Master of Information Technology",
           meta: "Sep 2026 – Jun 2027",
+          gpa: "Current cGPA: 3.8/4.3",
           note: "Current student; expected to graduate in June 2027.",
           bullets: [
             "<strong>Relevant coursework:</strong> Data Mining and Knowledge Discovery, Advanced Algorithms, Machine Learning.",
@@ -38,7 +39,7 @@ export const cvEn: Cv = {
           outline: "HKBU",
           subtitle: "Bachelor of Science (Hons.) in Computer Science — First Class Honours",
           meta: "Sep 2021 – Jun 2025",
-          note: "Cumulative GPA: 3.66/4.0",
+          gpa: "Cumulative GPA: 3.66/4.0",
           bullets: [
             "<strong>Relevant coursework:</strong> Software Engineering, Artificial Intelligence Application Development.",
           ],

@@ -27,6 +27,7 @@ export const cvZh: Cv = {
           title: "香港科技大学",
           subtitle: "信息技术硕士",
           meta: "2026年9月 – 2027年6月",
+          gpa: "当前 cGPA：3.8/4.3",
           note: "在读，预计于 2027 年 6 月毕业。",
           bullets: [
             "<strong>相关课程：</strong>数据挖掘与知识发现、高级算法、机器学习。",
@@ -36,7 +37,7 @@ export const cvZh: Cv = {
           title: "香港浸会大学",
           subtitle: "计算机科学理学士（荣誉）— 一级荣誉",
           meta: "2021年9月 – 2025年6月",
-          note: "总 GPA：3.66/4.0",
+          gpa: "总 GPA：3.66/4.0",
           bullets: [
             "<strong>相关课程：</strong>软件工程、人工智能应用开发。",
           ],
